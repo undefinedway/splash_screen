@@ -47,11 +47,15 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
   
-flutter_native_splash: 
-  android:  true 
-  ios:  true 
-  color:  "#ffffff"
+flutter_native_splash:
+  android: true
+  ios: true
+  color: "#ffffff"
   image: "assets/icon/icon.png"
+
+  android_12:
+    color: "#ffffff"
+    image: "assets/icon/icon.png"
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
