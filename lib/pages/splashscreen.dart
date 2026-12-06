@@ -1,8 +1,31 @@
+
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:splash_screen/pages/onboard.dart';
 
-class SplashScreen extends StatelessWidget {
+class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
+
+  @override
+  State<SplashScreen> createState() => _SplashScreenState();
+}
+
+class _SplashScreenState extends State<SplashScreen> {
+  @override
+  void initState() {
+    super.initState();
+
+    Future.delayed(const Duration(seconds: 2), () {
+      if (!mounted) return;
+
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(
+          builder: (context) => const OnboardingScreen(),
+        ),
+      );
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -23,15 +46,15 @@ class SplashScreen extends StatelessWidget {
 
             const SizedBox(height: 20),
 
-           // Anak kedua: Nama aplikasi
+            // Anak kedua: Nama aplikasi
             Text(
               'Kuroneko',
               style: GoogleFonts.poppins(
-              fontSize: 30,
-              fontWeight: FontWeight.bold,
-              letterSpacing: 3,
-              color: Colors.black,
-             ),
+                fontSize: 30,
+                fontWeight: FontWeight.bold,
+                letterSpacing: 3,
+                color: Colors.black,
+              ),
             ),
 
             const SizedBox(height: 10),
@@ -40,9 +63,9 @@ class SplashScreen extends StatelessWidget {
             Text(
               'A little space for cat lovers.',
               style: GoogleFonts.poppins(
-              fontSize: 14,
-              color: Colors.black54,
-              letterSpacing: 1,
+                fontSize: 14,
+                color: Colors.black54,
+                letterSpacing: 1,
               ),
             ),
 
