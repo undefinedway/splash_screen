@@ -16,14 +16,14 @@ class _SplashScreenState extends State<SplashScreen> {
     super.initState();
 
     Future.delayed(const Duration(seconds: 2), () {
-      if (!mounted) return;
+      if (!mounted) return; 
 
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(
           builder: (context) => const OnboardingScreen(),
         ),
-      );
+      ); // ini buat pindah ke halaman onboard setelah 2 detik
     });
   }
 
