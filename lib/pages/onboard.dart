@@ -161,7 +161,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
               const SizedBox(height: 28),
 
-              // ini tu tombol next  buat ke halaman selnajutnya, trs kalau halaman terakhir langsung ke home (?)
+              // ini tu tombol next  buat ke halaman selnajutnya, trs kalau halaman terakhir langsung ke home 
               SizedBox(
                 width: double.infinity,
                 height: 55,
