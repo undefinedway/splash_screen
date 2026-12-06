@@ -3,12 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:splash_screen/pages/onboard.dart';
 
-class SplashScreen extends StatefulWidget {
+class SplashScreen extends StatefulWidget { 
   const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
-}
+} //pakai stateful soalnya buat indikator titiknya biar bisa berubah sesuai halaman onboard yg lagi ditampilin
 
 class _SplashScreenState extends State<SplashScreen> {
   @override
